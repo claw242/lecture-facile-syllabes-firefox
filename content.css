@@ -1,0 +1,6 @@
+/* Créé avec l'aide de l'IA — Loupe & Lettres */
+.lf-mot > .lf-a { color: var(--lf-ca, #1a4fd6) !important; }
+.lf-mot > .lf-b { color: var(--lf-cb, #c4161c) !important; }
+.lf-mot > .lf-m { color: var(--lf-cm, #8a8a8a) !important; }
+#lf-regle { position: fixed; left: 0; right: 0; height: 2.2em; pointer-events: none; z-index: 2147483647;
+  background: rgba(255, 235, 59, 0.28); border-top: 2px solid rgba(0,0,0,.35); border-bottom: 2px solid rgba(0,0,0,.35); display: none; }

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Lecture facile : réglages</title>
+<style>
+body{font-family:'Atkinson Hyperlegible',Arial,sans-serif;max-width:720px;margin:24px auto;padding:0 16px;line-height:1.6}
+fieldset{margin:16px 0;padding:12px 16px} label{display:block;margin:8px 0} input[type=text]{width:60%;padding:6px}
+button{padding:8px 14px;font-size:15px;cursor:pointer} .pro{background:#fff8dc;border:1px solid #d4b200}
+small{color:#555} .ia{font-size:13px;color:#444;margin-top:24px}
+</style></head><body>
+<h1>Lecture facile : syllabes en couleur</h1>
+<p>Extension française pour faciliter la lecture (dyslexie, lecteurs débutants). Créée avec l'aide de l'IA par Loupe &amp; Lettres.</p>
+
+<fieldset><legend>Gratuit</legend>
+<label><input type="checkbox" id="actif"> Style lisible activé sur les pages</label>
+<label><input type="checkbox" id="police"> Police très lisible (Atkinson Hyperlegible, licence OFL)</label>
+<label>Taille du texte : <input type="number" id="taille" min="80" max="250" step="5"> %</label>
+<label>Interligne : <input type="number" id="interligne" min="1" max="3" step="0.1"></label>
+<label>Espacement des lettres : <input type="number" id="espacement" min="0" max="0.3" step="0.01"> em</label>
+<label><input type="checkbox" id="regle"> Règle de lecture (bande qui suit la souris)</label>
+<p><small>Syllabes en couleur sur le texte sélectionné : clic droit « Colorer les syllabes de la sélection », ou Alt+Maj+S.</small></p>
+</fieldset>
+
+<fieldset class="pro"><legend>Pro (licence à vie)</legend>
+<p>Le Pro ajoute : coloration automatique de toute la page, réglages gardés pour chaque site, lettres muettes en gris, couleurs au choix.</p>
+<div id="proetat"></div>
+<label>Clé de licence : <input type="text" id="cle" autocomplete="off" spellcheck="false"></label>
+<button id="activer">Activer la licence</button> <button id="retirer">Retirer la licence</button>
+<p id="msg" role="status"></p>
+<p><small>Quand vous cliquez sur « Activer », la clé est envoyée à Gumroad (api.gumroad.com) pour être vérifiée, avec votre accord. Rien d'autre n'est envoyé, jamais : aucune statistique, aucun texte de page.</small></p>
+<p><a id="acheter" href="#" target="_blank" rel="noopener">Obtenir la licence Pro</a></p>
+<label><input type="checkbox" id="auto"> Colorer automatiquement toute la page</label>
+<label><input type="checkbox" id="muettes"> Griser les lettres muettes de fin de mot (e, es) <small>(approximatif)</small></label>
+<label>Couleur syllabes impaires : <input type="color" id="ca"></label>
+<label>Couleur syllabes paires : <input type="color" id="cb"></label>
+<label>Couleur lettres muettes : <input type="color" id="cm"></label>
+<label><input type="checkbox" id="site"> Garder ces réglages pour ce site seulement : <input type="text" id="hote" placeholder="exemple.fr"></label>
+</fieldset>
+
+<fieldset><legend>Corriger un mot mal découpé</legend>
+<label>Mot : <input type="text" id="cmot"> Découpage : <input type="text" id="cdec" placeholder="ex. ta-ble"></label>
+<button id="corriger">Enregistrer la correction</button> <span id="cmsg" role="status"></span>
+<p><small>La correction reste sur votre ordinateur. Rien n'est envoyé.</small></p>
+</fieldset>
+
+<p class="ia">Découpage par règles : des erreurs restent possibles (le texte n'est pas validé par un linguiste). Créé avec l'aide de l'IA — Loupe &amp; Lettres. <a href="#" id="boutique" target="_blank" rel="noopener">Nos autres produits</a>.</p>
+<script src="config.js"></script><script src="options.js"></script></body></html>
